@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warda Restaurant | Moroccan dining among flowers</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <a class="mark" href="#top">Warda</a><!-- [REPLACE: ./assets/warda-logo.svg] -->
+  <button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#about" data-t="about">About</a><a href="#spaces" data-t="spaces">Spaces</a><a href="#menu" data-t="menu">Menu</a><a href="#newyear" data-t="ny">New Year</a><a href="#gallery" data-t="gallery">Gallery</a>
+    <select id="lang" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">AR</option></select>
+    <a class="btn" href="#reserve" data-t="reserve">Reserve a Table</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <video autoplay muted loop playsinline preload="metadata" poster="./assets/warda-hero-poster.jpg" aria-hidden="true"><source src="./assets/warda-hero.mp4" type="video/mp4"></video>
+  <div class="hero-text">
+    <p class="word">Warda</p>
+    <h1 data-t="h1">Moroccan dining among flowers, for your table</h1>
+    <a class="btn" href="#reserve" data-t="reserve">Reserve a Table</a>
+  </div>
+</section>
+
+<section id="about" class="split">
+  <div><h2>A table set the Moroccan way</h2>
+  <p>Warda means rose. Come for tagine, shared mezze and mint tea, served in a room of zellige, lantern light and flowers.</p></div>
+  <figure class="arch"><img src="./assets/warda-courtyard.jpg" alt="Courtyard dining room with zellige, lanterns and roses"></figure>
+</section>
+
+<section id="spaces" class="wrap"><h2>Where you’ll sit</h2>
+  <div class="spaces">
+    <figure><img src="./assets/warda-courtyard.jpg" alt="The courtyard"><figcaption>The courtyard, for long dinners</figcaption></figure>
+    <figure><img src="./assets/interior-salon.jpg" alt="The salon"><figcaption>The salon, for quieter evenings</figcaption></figure>
+    <figure><img src="./assets/warda-tea.jpg" alt="Mint tea with rosebuds"><figcaption>Tea, to close the meal</figcaption></figure>
+  </div>
+</section>
+
+<section class="bleed"><img src="./assets/warda-tagine.jpg" alt="Tagine and mezze spread"></section>
+
+<section id="menu" class="wrap"><h2>From the kitchen</h2>
+  <div id="filters" class="filters" role="group" aria-label="Filter menu"></div>
+  <ul id="dishes" class="dishes" aria-live="polite"></ul>
+</section>
+
+<section id="newyear" class="ny">
+  <img src="./assets/warda-new-year-table.jpg" alt="Candlelit floral table set for New Year">
+  <div><h2>The New Year menu</h2><ol id="courses"></ol><p id="nyprice"></p>
+  <a class="btn" href="#reserve">Reserve a Table</a></div>
+</section>
+
+<section id="gallery" class="wrap"><h2>Gallery</h2><div id="grid" class="grid"></div></section>
+
+<section id="reserve" class="wrap narrow"><h2>Reserve a table</h2>
+  <form id="form" novalidate>
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" required autocomplete="tel" pattern="[+0-9 ()\-]{8,}"></label>
+    <label>Date<input name="date" type="date" required></label>
+    <label>Time<input name="time" type="time" required></label>
+    <label>Guests<input name="guests" type="number" min="1" max="20" value="2" required></label>
+    <label class="full">Requests<textarea name="notes" rows="3"></textarea></label>
+    <button class="btn full">Request a table</button>
+  </form>
+  <div id="done" role="status" tabindex="-1" hidden></div>
+</section>
+</main>
+<footer>
+  <p class="mark">Warda</p>
+  <p>Old Medina, Fes, Morocco<br>[REPLACE: street address]<br><a href="#" id="map">[REPLACE: Google Maps URL]</a></p>
+  <p>[REPLACE: Opening hours]<br>[REPLACE: New Year’s Eve and New Year hours]</p>
+  <p><a href="https://wa.me/212773684299">WhatsApp 0773684299</a><br><a href="tel:+212773684299">0773684299</a><br>[REPLACE: Email]<br>[REPLACE: Instagram]</p>
+</footer>
+<dialog id="box" aria-label="Photo viewer"><button data-close>Close</button><button data-step="-1" aria-label="Previous photo">‹</button><figure><img alt=""><figcaption aria-live="polite"></figcaption></figure><button data-step="1" aria-label="Next photo">›</button></dialog>
+<script src="menu-data.js"></script><script src="main.js"></script>
+</body></html>
